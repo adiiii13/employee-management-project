@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand shadow-sm bg-white border-bottom">
+
+        <div class="container-fluid">
+    
+            <span class="navbar-brand fw-bold text-dark">
+    
+                Employee Management System
+    
+            </span>
+    
+            <div class="d-flex align-items-center">
+    
+                <span class="me-4">
+    
+                    <i class="fa-solid fa-circle-user"></i>
+    
+                    {{ name }}
+    
+                </span>
+    
+                <button id="logoutBtn" class="btn btn-danger">
+    
+                    Logout
+    
+                </button>
+    
+            </div>
+    
+        </div>
+    
+    </nav>
+    
+<div class="container-fluid">
+
+    <div class="row align-items-stretch">
+
+        <div class="col-md-3 col-lg-2 bg-dark text-white min-vh-100 p-3">
+            
+            <h4 class="text-center mt-3">
+
+                <i class="fa-solid fa-building"></i>
+                
+                EMS
+                
+                </h4>
+                
+                <p class="text-center text-secondary">
+                
+                {{ role|capitalize }}
+                
+                </p>
+
+            <hr>
+            <button id="dashboardBtn" class="btn btn-outline-light w-100 mb-5 ">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </button>
+            {% if role == "admin" %}
+            <button id="addEmployeeBtn" class="btn btn-outline-light w-100 mb-3  ">
+                <i class="fa-solid fa-user-plus"></i>
+                Add Employee
+            </button>
+        
+            <button id="employeeBtn" class="btn btn-outline-light w-100 mb-3">
+                <i class="fa-solid fa-users"></i>
+                View Employees
+            </button>
+        
+            <button id="updateBtn" class="btn btn-outline-light w-100 mb-3">
+                <i class="fa-solid fa-user-pen"></i>
+                Update Employee
+            </button>
+        
+
+        
+            <button id="filterBtn" class="btn btn-outline-light w-100 mb-3">
+                <i class="fa-solid fa-filter"></i>
+                Filter Employee
+            </button>
+
+            {% endif %}
+            {% if role != "admin" %}
+            <button id="profileBtn" class="btn btn-outline-light w-100 mb-3">
+                <i class="fa-solid fa-user"></i>
+
+                My Profile
+                
+                </button>
+            {% endif %}
+                
+                <button id="changePasswordBtn" class="btn btn-outline-light w-100 mb-3">
+                    <i class="fa-solid fa-key"></i>
+                
+                Change Password
+                
+                </button>
+
+
+        </div>
+
+        <div class="col-md-9 col-lg-10 p-4" id="content">
+
+                        
+                
+        </div>
+
+    </div>
+
+</div>
+{% if message %}
+
+<script>
+ 
+
+    alert("{{ message }}");
+
+    </script>
+    {% endif %}
+<script src ="/static/script.js"></script>
+</body>
+</html>

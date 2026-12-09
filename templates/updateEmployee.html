@@ -1,0 +1,175 @@
+<style>
+    #updateFormContainer{
+        display:none;
+        margin-top:20px;
+    }
+
+    .card{
+        max-width:800px;
+        margin:auto;
+    }
+</style>
+
+<h2>Update Employee</h2>
+
+<div class="mb-3">
+    <label class="form-label">Employee ID</label>
+
+    <input
+        type="text"
+        id="searchEmployeeID"
+        class="form-control"
+        placeholder="Enter Employee ID">
+</div>
+
+<button
+    class="btn btn-primary"
+    id="searchEmployeeBtn">
+    Search
+</button>
+
+<hr>
+
+<div id="updateFormContainer">
+
+    <div class="card shadow">
+
+        <div class="card-body">
+
+            <form id="updateEmployeeForm">
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Employee ID</label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="updateEmployeeID"
+                            readonly>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Name</label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="updateName">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Email</label>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="updateEmail">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Gender</label>
+
+                        <select
+                            class="form-select"
+                            id="updateGender">
+
+                            <option>Male</option>
+                            <option>Female</option>
+
+                        </select>
+                    </div>
+                    
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Marital Status</label>
+
+                        <select
+                            class="form-select"
+                            id="updateMaritalStatus">
+
+                            <option>Single</option>
+                            <option>Married</option>
+
+                        </select>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Department</label>
+
+                        <select
+                            class="form-select"
+                            id="updateDepartment">
+
+                            <option>Data Analyst</option>
+                            <option>HR</option>
+                            <option>Software Engineer</option>
+                            
+
+                        </select>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">DOB</label>
+
+                        <input
+                            type="date"
+                            class="form-control"
+                            id="updateDOB">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Salary</label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            id="updateSalary">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Joining Year</label>
+                        <select  id="updateJoiningYear" name="JoiningYear" class="form-select" required>
+
+                            <option value="">Select Year</option>
+                
+                            <option>2026</option>
+                            <option>2025</option>
+                            <option>2024</option>
+                            <option>2023</option>
+                            <option>2022</option>
+                            <option>2021</option>
+                            <option>2020</option>
+                
+                        </select>
+
+
+                    </div>
+
+                </div>
+
+                <div class="mt-3">
+
+                    <button
+                        type="submit"
+                        class="btn btn-success">
+                        Update Employee
+                    </button>
+                
+                    <button
+                        type="button"
+                        class="btn btn-danger ms-2"
+                        id="deleteEmployeeBtn">
+                        Delete Employee
+                    </button>
+                
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

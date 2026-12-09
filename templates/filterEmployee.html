@@ -1,0 +1,76 @@
+<h2>Filter Employee</h2>
+
+<div class="row">
+
+    <div class="col-md-4">
+
+        <label class="form-label">Filter By</label>
+
+        <select class="form-select" id="filterType">
+
+            <option value="Department">Department</option>
+            <option value="Gender">Gender</option>
+            <option value="MaritalStatus">Marital Status</option>
+            <option value="JoiningYear">Joining Year</option>
+            <option value="Experience">Experience</option>
+
+        </select>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <label class="form-label">Value</label>
+
+        <select class="form-select" id="filterValue">
+
+            <option value="Data Analyst">Data Analyst</option>
+            <option value="HR">HR</option>
+            <option value="Software Engineer">Software Engineer</option>
+        
+        </select>
+
+    </div>
+
+    <div class="col-md-4 d-flex align-items-end">
+
+        <button class="btn btn-primary" id="filterEmployeeBtn">
+            Filter
+        </button>
+
+    </div>
+
+</div>
+
+<hr>
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-striped">
+
+    <thead>
+
+        <tr>
+
+            <th>Employee ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Gender</th>
+            <th>Experience</th>
+            <th>Marital Status</th>
+            <th>Department</th>
+            <th>DOB</th>
+            <th>Salary</th>
+            <th>Joining Year</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody id="filterTableBody">
+
+    </tbody>
+
+</table>
+
+</div>

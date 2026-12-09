@@ -1,0 +1,156 @@
+<h2 class="mb-4">Add Employee</h2>
+
+<form id="addEmployeeForm">
+
+    <div class="mb-3">
+
+        <label class="form-label">Employee ID</label>
+
+        <input type="text"
+               name="EmployeeID"
+               class="form-control"
+               placeholder="Enter Employee ID"
+               required>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label class="form-label">Name</label>
+
+        <input type="text"
+               name="Name"
+               class="form-control"
+               placeholder="Enter Employee Name"
+               required>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label class="form-label">Email</label>
+
+        <input type="email"
+               name="Email"
+               class="form-control"
+               placeholder="Enter Email"
+               required>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label class="form-label">Gender</label>
+
+        <select name="Gender" class="form-select" required>
+
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+
+        </select>
+
+    </div>
+
+
+
+    <div class="mb-3">
+
+        <label class="form-label">Marital Status</label>
+
+        <select name="MaritalStatus" class="form-select" required>
+
+            <option value="">Select Status</option>
+            <option>Single</option>
+            <option>Married</option>
+
+        </select>
+
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Department</label>
+    
+        <select
+            class="form-select"
+            id="department"
+            name="Department"
+            required>
+    
+            <option value="" selected disabled>Select Department</option>
+            <option value="Data Analyst">Data Analyst</option>
+            <option value="HR">HR</option>
+            <option value="Software Engineer">Software Engineer</option>
+    
+        </select>
+    </div>
+
+    <div class="mb-3">
+
+        <label class="form-label">Date of Birth</label>
+
+        <input type="date"
+               name="DOB"
+               class="form-control"
+               required>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label class="form-label">Salary</label>
+
+        <input type="number"
+               name="Salary"
+               class="form-control"
+               min="0"
+               required>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label class="form-label">Joining Year</label>
+
+        <select name="JoiningYear" class="form-select" required>
+
+            <option value="">Select Year</option>
+
+            <option>2026</option>
+            <option>2025</option>
+            <option>2024</option>
+            <option>2023</option>
+            <option>2022</option>
+            <option>2021</option>
+            <option>2020</option>
+
+        </select>
+
+    </div>
+
+    <div class="mb-4">
+
+        <label class="form-label">Password</label>
+
+        <input type="password"
+               name="Password"
+               class="form-control"
+               required>
+
+    </div>
+
+    <button type="submit" class="btn btn-success">
+
+        Add Employee
+
+    </button>
+
+    <button type="reset" class="btn btn-secondary ms-2">
+
+        Reset
+
+    </button>
+
+</form>
+
